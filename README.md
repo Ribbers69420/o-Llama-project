@@ -24,6 +24,7 @@ A Vite + React 19 + TypeScript + Tailwind CSS v4 prototype with three interactiv
 | `.github/workflows/ci.yml` | CI: app checks and the PDF build, described below |
 | `docs/realtime-api-guide.md`, `python/realtime_session.py` | De-duplicated OpenAI Realtime API guide and a cleaned-up Python session-manager example |
 | `scripts/quality-check.mjs`, [`QUALITY_REPORT.md`](./QUALITY_REPORT.md) | Dataset analyser (paragraph de-duplication and code lints) and the report on the dataset it was used to clean up |
+| [`model-archive/`](./model-archive/README.md) | PowerShell script that downloads Qwen3.8-27B at a pinned revision, verifies it twice (Hugging Face checksums and a SHA-256 manifest kept in this repo) and writes provenance files. Instructions in Danish. |
 
 ## Run the app
 
